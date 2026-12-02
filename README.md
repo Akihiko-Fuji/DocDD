@@ -73,6 +73,7 @@ DocDDでは、これらを要求、仕様、設計、試験、変更記録とし
 | 自分用のコピーを作る | [GitHubの無料アカウント](https://github.com/signup) | Fork、変更履歴、ブランチ、プルリクエストを利用可能 |
 | AIによるコード作成・修正を試す | [ChatGPTアカウント](https://chatgpt.com/) | [ChatGPT Codex](https://chatgpt.com/codex)のFreeプランで小規模な開発作業を試用可能 |
 | 教材を自分のPCで動かす | Git、Python、PostgreSQLなど | 必要なソフトウェアを無料でダウンロード・利用可能 |
+※ Codexの代わりに、Claude codeなどの他のツールでも問題ありません。非IT系エンジニアが、一番扱いやすいだろうという点で、Codexをベースにしています。
 
 主に使用する[Git](https://git-scm.com/)、[Python](https://www.python.org/)、[PostgreSQL](https://www.postgresql.org/)、[Visual Studio Code](https://code.visualstudio.com/)は無償で利用できます。pytest、Streamlit、PygameなどのPythonライブラリも、教材の手順に従って無償でインストールできます。
 
