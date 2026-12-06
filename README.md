@@ -5,6 +5,33 @@
 [![Repository quality](https://github.com/Akihiko-Fuji/DocDD/actions/workflows/repository-quality.yml/badge.svg)](https://github.com/Akihiko-Fuji/DocDD/actions/workflows/repository-quality.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 
+## 目次
+
+- [DocDD とは何か](#docdd-とは何か)
+- [本リポジトリにおけるDocDDの考え方](#本リポジトリにおけるdocddの考え方)
+  - [DocDD の将来性](#docdd-の将来性)
+  - [現場の知識と、判断に至った経緯を残す](#現場の知識と判断に至った経緯を残す)
+  - [文書・コード・テストを相互に管理する](#文書コードテストを相互に管理する)
+  - [SDDとの関係](#sddとの関係)
+- [AI時代にDocDDが必要になる理由](#ai時代にdocddが必要になる理由)
+- [はじめての方向け：無料で読む・動かす・改変する](#はじめての方向け無料で読む動かす改変する)
+  - [無料で始められる範囲](#無料で始められる範囲)
+  - [最初に読む順番](#最初に読む順番)
+  - [自分のテーマへ改変する](#自分のテーマへ改変する)
+- [このリポジトリの位置づけ](#このリポジトリの位置づけ)
+  - [1. results_record_db/](#1-results_record_db)
+  - [2. Block_Puzzle_DocDD/](#2-block_puzzle_docdd)
+- [このリポジトリで主に見てほしいこと](#このリポジトリで主に見てほしいこと)
+- [誰向けのリポジトリか](#誰向けのリポジトリか)
+- [ディレクトリの考え方](#ディレクトリの考え方)
+- [このリポジトリの価値](#このリポジトリの価値)
+- [補足](#補足)
+- [動作確認](#動作確認)
+- [公開範囲と注意事項](#公開範囲と注意事項)
+- [質問・連絡・コントリビューション](#質問連絡コントリビューション)
+- [ライセンス](#ライセンス)
+
+
 ## DocDD とは何か
 
 **DocDD（Document-Driven Development／ドキュメント駆動開発・文書駆動開発）とは、ドキュメントを単なる開発の付随成果物ではなく、システム開発の起点や判断の基準として位置づける開発アプローチです。**
