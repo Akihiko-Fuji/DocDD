@@ -148,7 +148,8 @@ SDD（Spec-Driven Development／仕様駆動開発）は、何を作るかとそ
 その後、FORTRANやCOBOLをはじめとする高水準言語とコンパイラが実用化され、人間は機械語の細部を直接扱わずに、より業務や処理内容に近い表現でプログラムを記述できるようになりました。
 
 生成AIの登場によって、この抽象化がさらに一段上へ広がりつつあります。
-<img width="1024" alt="生成AI時代の開発ピラミッド比較" src="https://github.com/user-attachments/assets/750a26a2-a1f6-4745-8c46-d52d3b4a1b5c" />
+
+<img width="1024" alt="生成AI時代の開発ピラミッド比較" src="./development_pyramids.svg" />
 
 従来、コード実装の段階で人が直接記述していた中心は、Python、Java、C++などの高水準言語でした。
 現在は、要求、仕様、制約、受入条件、テスト観点などを自然言語で整理し、AIやCoding Agentの支援を受けながら、高水準言語による実装へ展開することが可能になっています。
