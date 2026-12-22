@@ -184,6 +184,8 @@ StreamlitでKPI可視化
 
 ### DocDDの文書体系を見たい
 
+実際に開発・運用を続ける業務システムでの文書体系は、[実運用を続ける業務システムの文書体系と開発プロセス](./docs/docdd_operational_development.md)で紹介しています。業務ドメイン知識を開発の出発点とし、現行仕様、改修計画、運用手順、検証証跡、開発方針などを分けて管理する推奨構成例です。
+
 DocDDの構造を見るための補助教材はこちらです。
 
 - [`Block_Puzzle_DocDD/`](./Block_Puzzle_DocDD/)
